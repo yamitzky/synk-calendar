@@ -1,0 +1,22 @@
+{
+  "name": "@synk-cal/cli",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/reminder_cli.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts",
+    "reminder": "tsx src/reminder_cli.ts"
+  },
+  "dependencies": {
+    "@synk-cal/domain": "workspace:*",
+    "@synk-cal/usecase": "workspace:*",
+    "@synk-cal/repository": "workspace:*",
+    "date-fns": "^4.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.1.6",
+    "eslint": "^8.38.0",
+    "tsx": "^4.19.2"
+  }
+}
