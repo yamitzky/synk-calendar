@@ -1,9 +1,16 @@
+credential.json
+
 env.yaml
 
 node_modules
 
-/.cache
-/build
 .env
 
 *storybook.log
+
+# Workspace specific
+/apps/*/node_modules
+/apps/*/.cache
+/apps/*/build
+/packages/*/node_modules
+/packages/*/dist

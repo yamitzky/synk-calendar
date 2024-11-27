@@ -1,10 +1,8 @@
 import { parseISO } from 'date-fns'
-import { config } from '~/config'
-import type { NotificationRepository } from '~/domain/notification'
-import { ConsoleNotificationRepository } from '~/repository/console_notification'
-import { GoogleCalendarRepository } from '~/repository/google_calendar'
-import { WebhookNotificationRepository } from '~/repository/webhook_notification'
-import { processReminders } from '~/usecase/process_reminders'
+import { config } from '@synk-cal/config'
+import type { NotificationRepository } from '@synk-cal/domain'
+import { ConsoleNotificationRepository, GoogleCalendarRepository, WebhookNotificationRepository } from '@synk-cal/repository'
+import { processReminders } from '@synk-cal/usecase'
 
 async function main() {
   /**
