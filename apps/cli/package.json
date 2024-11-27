@@ -1,0 +1,20 @@
+{
+  "name": "@synk-cal/cli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "reminder": "tsx src/reminder_cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@synk-cal/domain": "workspace:*",
+    "@synk-cal/usecase": "workspace:*",
+    "@synk-cal/repository": "workspace:*",
+    "date-fns": "^4.1.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.1.6"
+  }
+}

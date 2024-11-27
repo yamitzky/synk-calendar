@@ -7,3 +7,13 @@ node_modules
 .env
 
 *storybook.log
+
+# Monorepo specific
+/apps/*/node_modules
+/apps/*/.cache
+/apps/*/build
+/apps/*/.env
+/packages/*/node_modules
+/packages/*/.cache
+/packages/*/build
+/packages/*/.env
