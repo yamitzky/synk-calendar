@@ -1,0 +1,21 @@
+{
+  "name": "@synk-cal/reminder-cloud-functions",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "functions-framework --target=processReminders",
+    "deploy": "gcloud functions deploy process-reminders --gen2 --runtime=nodejs18 --region=us-central1 --source=. --entry-point=processReminders --trigger-topic=hourly-tick"
+  },
+  "dependencies": {
+    "@google-cloud/functions-framework": "^3.1.0",
+    "@synk-cal/core": "workspace:*",
+    "@synk-cal/repository": "workspace:*",
+    "@synk-cal/usecase": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "typescript": "^5.1.6"
+  }
+}
