@@ -1,0 +1,20 @@
+{
+  "name": "reminder-cloud-functions",
+  "version": "1.0.0",
+  "description": "Cloud Functions for processing reminders",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "deploy": "gcloud functions deploy reminderFunction --runtime nodejs16 --trigger-http --allow-unauthenticated"
+  },
+  "dependencies": {
+    "@synk-cal/core": "workspace:*",
+    "@synk-cal/repository": "workspace:*",
+    "@synk-cal/usecase": "workspace:*",
+    "express": "^4.17.1"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.13",
+    "typescript": "^4.5.4"
+  }
+}
