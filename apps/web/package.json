@@ -2,16 +2,12 @@
   "name": "@synk-cal/web",
   "sideEffects": false,
   "type": "module",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "main": "./build/server/index.js",
   "bin": {
     "synk-cal": "./bin/server.js"
   },
-  "files": [
-    "bin",
-    "public",
-    "build"
-  ],
+  "files": ["bin", "public", "build"],
   "scripts": {
     "build": "remix vite:build",
     "dev": "remix vite:dev",
