@@ -7,7 +7,11 @@
   "bin": {
     "synk-cal": "./bin/server.js"
   },
-  "files": ["bin", "public", "build"],
+  "files": [
+    "bin",
+    "public",
+    "build"
+  ],
   "scripts": {
     "build": "remix vite:build",
     "dev": "remix vite:dev",
@@ -38,6 +42,7 @@
     "accept-language-parser": "^1.5.0",
     "date-fns": "^4.1.0",
     "express": "^4.21.2",
+    "firebase-admin": "^13.1.0",
     "framer-motion": "^11.11.17",
     "html-react-parser": "^5.1.18",
     "isbot": "^4.1.0",
@@ -72,6 +77,7 @@
     "tailwindcss": "^3.4.4",
     "typescript": "^5.1.6",
     "vite": "^5.1.0",
+    "vite-plugin-cjs-interop": "^2.1.6",
     "vite-tsconfig-paths": "^4.2.1"
   }
 }
