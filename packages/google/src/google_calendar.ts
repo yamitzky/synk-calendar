@@ -22,12 +22,12 @@ export class GoogleCalendarRepository implements CalendarRepository {
     })
 
     const authClient = await auth.getClient()
-    // @ts-expect-error
+    // @ts-expect-error The Google Calendar API client does not have a subject property.
     if (!authClient.subject) {
-      // @ts-expect-error
+      // @ts-expect-error The Google Calendar API client does not have a subject property.
       authClient.subject = config.GOOGLE_AUTH_SUBJECT
     }
-    // @ts-expect-error
+    // @ts-expect-error The Google Calendar API client does not have a subject property.
     calendarClient = google.calendar({ version: 'v3', auth: authClient })
 
     return calendarClient

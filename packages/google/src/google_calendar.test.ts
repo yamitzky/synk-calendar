@@ -24,9 +24,9 @@ describe('GoogleCalendarRepository', () => {
       }
       const mockCalendar = { version: 'v3', auth: {} }
 
-      // biome-ignore lint/suspicious/noExplicitAny: test
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
       vi.mocked(google.auth.GoogleAuth).mockReturnValue(mockAuth as any)
-      // biome-ignore lint/suspicious/noExplicitAny: test
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
       vi.mocked(google.calendar).mockReturnValue(mockCalendar as any)
 
       const client = await repository.getCalendarClient()
@@ -58,7 +58,7 @@ describe('GoogleCalendarRepository', () => {
         events: { list: mockListEvents },
       }
 
-      // biome-ignore lint/suspicious/noExplicitAny: test
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
       vi.spyOn(repository, 'getCalendarClient').mockResolvedValue(mockCalendar as any)
 
       const minDate = new Date('2023-01-01')
