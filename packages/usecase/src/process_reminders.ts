@@ -2,6 +2,7 @@ import type { CalendarRepository, NotificationRepository, ReminderSettingsReposi
 import { config } from '@synk-cal/core'
 import { addMinutes, isSameMinute, parseISO, subMinutes } from 'date-fns'
 import { Eta } from 'eta'
+import { getEvents } from './get_events'
 
 const DEFAULT_TEMPLATE = 'Reminder: "<%= it.title %>" starts in <%= it.minutesBefore %> minutes.'
 
@@ -18,7 +19,7 @@ export async function processReminders(
   const events = (
     await Promise.all(
       calendarRepositories.map((calendarRepository) =>
-        calendarRepository.getEvents(baseTime, addMinutes(baseTime, maxMinutesBefore)),
+        getEvents({ calendarRepository, minDate: baseTime, maxDate: addMinutes(baseTime, maxMinutesBefore) }),
       ),
     )
   ).flat()
